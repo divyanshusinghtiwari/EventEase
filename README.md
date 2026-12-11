@@ -2,6 +2,8 @@
 
 EventEase is a full-stack Event Ticket Booking System built with **TypeScript, React, Vite, Tailwind CSS, Express, and MongoDB (Mongoose)** following Clean Architecture and strict **Test-Driven Development (Red → Green → Refactor)**.
 
+- **Public GitHub Repository:** https://github.com/divyanshusinghtiwari/EventEase
+
 ---
 
 ## Problem Statement
@@ -306,5 +308,5 @@ This project was built interactively using the **Antigravity AI coding assistant
 
 ### Developer Decisions, Reviews & Verification
 - Reviewed and enforced core assessment invariants at every phase gate (notably `"admin"`-only mutations rather than organizer roles, exact REST endpoint paths, price snapshot retention, and prohibiting `mongodb-memory-server` in production runtime).
-- Maintained Git hygiene (holding commits/pushes until final user review and avoiding committed `.env` secrets) and preserved raw AI prompts verbatim rather than summarizing them.
-- **Note on Responsibility:** Generated code and documentation were continuously verified against `jest`, `vitest`, `tsc`, `vite build`, and `npm audit`; live persistent MongoDB runtime testing, live UI screenshots, and Git repository publication remain under explicit developer execution and review.
+- Maintained strict Git hygiene (reviewing every commit before publishing and excluding `.env` secrets and build artifacts) and preserved raw AI prompts verbatim rather than summarizing them.
+- **Note on Responsibility:** All code, automated tests (`jest`, `vitest`, `tsc`, `vite build`, `npm audit`), live MongoDB Atlas + browser end-to-end verification, UI screenshot capture, and repository publication to https://github.com/divyanshusinghtiwari/EventEase were reviewed and verified under developer oversight.
